@@ -1,13 +1,12 @@
-## Hi there 👋
+## Hey, I'm Faris 👋
 
-I'm Faris, a **Software Engineer** focused on building reliable, scalable systems with clean architecture and strong engineering practices.
+**Software Engineer & Co-founder** passionate about building scalable, reliable, and maintainable software with clean architecture and strong engineering practices.
 
-- 🔭 Software Engineer at [Shortcut](https://shortcutco.sa/ar/)
-- 🔭 Co-founder at [Mahlool](https://mahlool.sa/)
-- 🎓 B.Sc. in **Computer Science** (in progress) - Imam Abdulrahman Bin Faisal University
-- 📫 farisalherf@gmail.com
+- 🚀 Co-founder at [Mahlool](https://mahlool.sa/)
+- 💻 Software Engineer at [Shortcut](https://shortcutco.sa/ar/)
+- 🎓 B.Sc. in Computer Science (in progress) — Imam Abdulrahman Bin Faisal University
+- 📫 [farisalherf@gmail.com](mailto:farisalherf@gmail.com)
 
 ---
 
-### 🦖 A little fun
 ![Dino](https://raw.githubusercontent.com/farishrf/farishrf/master/dino.gif)
